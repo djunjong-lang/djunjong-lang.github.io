@@ -1,14 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://djunjong-lang.github.io/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://djunjong-lang.github.io/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/brands/roborock/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/brands/dreame/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/brands/ecovacs/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://djunjong-lang.github.io/brands/narwal/</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://djunjong-lang.github.io/brands/narwal/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/brands/mova/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://djunjong-lang.github.io/brands/xiaomi/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://djunjong-lang.github.io/brands/xiaomi/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/brands/everybot/</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://djunjong-lang.github.io/brands/cleaner/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://djunjong-lang.github.io/brands/cleaner/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://djunjong-lang.github.io/guides/nb-0365-xiaomi-m30s/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://djunjong-lang.github.io/guides/nb-0364-narwal-freo/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://djunjong-lang.github.io/guides/nb-0363-narwal-freo-x-cleaner/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://djunjong-lang.github.io/guides/nb-0362-narwal-freo-x-ultra/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://djunjong-lang.github.io/guides/nb-0361-narwal-freo-x-det/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://djunjong-lang.github.io/guides/nb-0360-ecovacs-compat-cleaner-2p/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/guides/nb-0359-ecovacs-cleaner-2p/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/guides/nb-0358-ecovacs-t50-pro-omni/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/guides/nb-0356-dreame-l20-cleaner/</loc><lastmod>2026-12-04</lastmod></url>
@@ -300,11 +306,17 @@
   <url><loc>https://djunjong-lang.github.io/guides/w1-0003-s8pro/</loc><lastmod>2026-10-19</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/guides/w1-0002-s9/</loc><lastmod>2026-10-19</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/guides/w1-0001-s10/</loc><lastmod>2026-10-18</lastmod></url>
-  <url><loc>https://djunjong-lang.github.io/reviews/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://djunjong-lang.github.io/reviews/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/reviews/it-digital/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/reviews/beauty-care/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://djunjong-lang.github.io/reviews/home-appliances/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://djunjong-lang.github.io/reviews/living-kitchen/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://djunjong-lang.github.io/reviews/home-appliances/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://djunjong-lang.github.io/reviews/living-kitchen/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://djunjong-lang.github.io/reviews/lj-224504669361/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://djunjong-lang.github.io/reviews/lj-224504649654-4l/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://djunjong-lang.github.io/reviews/lj-224504623268-30/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://djunjong-lang.github.io/reviews/lj-224504585939-max-uv-klh-9000uv/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://djunjong-lang.github.io/reviews/lj-224504534979-led/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://djunjong-lang.github.io/reviews/lj-224504485227/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/reviews/lj-224504433382/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/reviews/lj-224504377755-360-hepa/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/reviews/lj-224504324200/</loc><lastmod>2026-12-04</lastmod></url>
@@ -347,12 +359,12 @@
   <url><loc>https://djunjong-lang.github.io/reviews/lj-224501247110-4l-zh-lg901g/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/reviews/lj-224501161698/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/reviews/lj-224501083586/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://djunjong-lang.github.io/reviews/lj-224500669755-460ml/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/reviews/lj-224500997776-uv/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/reviews/lj-224500904190/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/reviews/lj-224500814942-27-ai-316/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/reviews/lj-224500748849/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/reviews/lj-224500703081-27/</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://djunjong-lang.github.io/reviews/lj-224500669755-460ml/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/reviews/lj-224500642335/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/reviews/lj-224500620253/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/reviews/lj-224500594158-md-8600/</loc><lastmod>2026-12-02</lastmod></url>
