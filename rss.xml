@@ -6,7 +6,21 @@
     <atom:link href="https://djunjong-lang.github.io/rss.xml" rel="self" type="application/rss+xml" />
     <description>로보락 · 드리미 · 에코백스 · 나르왈 · 모바 · 샤오미 기종별 소모품 규격·교체 체크리스트 아카이브</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 24 Dec 2026 02:44:42 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 03:36:11 +0900</lastBuildDate>
+    <item>
+      <title>[홀리데이+세일] 모바 S70 Ultra 롤러 호환 소모품 1년세트(세제 미포함) | 누적 상위 · 내일(24일) 10시 앵콜 30% 쿠폰 체크</title>
+      <link>https://djunjong-lang.github.io/guides/nb-0729-mova-s70-ultra-roller-nodet/</link>
+      <guid isPermaLink="true">https://djunjong-lang.github.io/guides/nb-0729-mova-s70-ultra-roller-nodet/</guid>
+      <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
+      <description>[홀리데이+세일] 모바 S70 Ultra 롤러 호환 점검 규격(점검 포인트 1, 모바 S70 Ultra 롤러 선택 기준과 핵심 특징, 점검 포인트 3) 및 교체 신호 비교.</description>
+    </item>
+    <item>
+      <title>[홀리데이+세일] 로보락 S8 MaxV Ultra 전용 세제 포함 호환 1년 세트 | 판매 31위 · 내일(24일) 10시 앵콜 30% 쿠폰 체크</title>
+      <link>https://djunjong-lang.github.io/guides/nb-0728-s8max-det/</link>
+      <guid isPermaLink="true">https://djunjong-lang.github.io/guides/nb-0728-s8max-det/</guid>
+      <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
+      <description>[홀리데이+세일] 로보락 S8 MaxV Ultra 점검 규격(점검 포인트 1, 로보락 S8 MaxV Ultra 선택 기준과 핵심 특징, 점검 포인트 3) 및 교체 신호 비교.</description>
+    </item>
     <item>
       <title>[홀리데이+세일] 나르왈 프레오 X 울트라 호환 소모품 물걸레·브러시 1년 패키지 | 판매 23위 · 내일(24일) 10시 앵콜 30% 쿠폰 체크</title>
       <link>https://djunjong-lang.github.io/guides/nb-0727-narwal-freo-x-ultra/</link>
@@ -342,20 +356,6 @@
       <guid isPermaLink="true">https://djunjong-lang.github.io/guides/nb-0643-s10-nodet/</guid>
       <pubDate>Wed, 16 Dec 2026 09:00:00 +0900</pubDate>
       <description>로보락 S10 MaxV Ultra 점검 규격(듀오디바이드 · 2발 사이드브러시, 반원형 메인 · 원형 미니 걸레, 중앙 세로탭 필터 · 회색 더스트백) 및 교체 신호 비교.</description>
-    </item>
-    <item>
-      <title>로보락 S10 MaxV Ultra 소모품 전용 세제 물걸레 더스트백 1년 세트｜한겨울 실내 난방·환기 부족 시 걸레 쉰내·필터 저하 예방법</title>
-      <link>https://djunjong-lang.github.io/guides/nb-0642-s10/</link>
-      <guid isPermaLink="true">https://djunjong-lang.github.io/guides/nb-0642-s10/</guid>
-      <pubDate>Wed, 16 Dec 2026 09:00:00 +0900</pubDate>
-      <description>로보락 S10 MaxV Ultra 점검 규격(반원형 메인·원형 미니 걸레 &amp; 전용 세제, 검은 프레임 중앙 세로탭 헤파필터, 듀오디바이드 브러시 · 2발 사이드 · 더스트백) 및 교체 신호 비교.</description>
-    </item>
-    <item>
-      <title>샤오미 로봇청소기 X10+ 기본 1년 세트·추가상품 가이드｜한파·환기 부족 시즌 걸레 비린내·필터 막힘 집중 관리법</title>
-      <link>https://djunjong-lang.github.io/guides/nb-0641-xiaomi-x10-plus/</link>
-      <guid isPermaLink="true">https://djunjong-lang.github.io/guides/nb-0641-xiaomi-x10-plus/</guid>
-      <pubDate>Wed, 16 Dec 2026 09:00:00 +0900</pubDate>
-      <description>샤오미 로봇청소기 X10 점검 규격(원형 물걸레 패드, 슬림 직사각 헤파필터, 브러시 · 크라프트 더스트백) 및 교체 신호 비교. 겨울철 환기가 어려워 베란다 건조가 더딘데, 헤파필터를 물세척한 뒤 반나절 만에 다시 끼워도 되나요?</description>
     </item>
   </channel>
 </rss>
