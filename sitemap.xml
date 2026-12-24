@@ -2,13 +2,13 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://djunjong-lang.github.io/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/brands/roborock/</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://djunjong-lang.github.io/brands/dreame/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://djunjong-lang.github.io/brands/ecovacs/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://djunjong-lang.github.io/brands/dreame/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://djunjong-lang.github.io/brands/ecovacs/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/brands/narwal/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/brands/mova/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/brands/xiaomi/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/brands/everybot/</loc><lastmod>2026-12-18</lastmod></url>
-  <url><loc>https://djunjong-lang.github.io/brands/cleaner/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://djunjong-lang.github.io/brands/cleaner/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/models/roborock-07021193/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/models/roborock-a76bbb5d/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/models/narwal-55365a07/</loc><lastmod>2026-12-18</lastmod></url>
@@ -62,10 +62,13 @@
   <url><loc>https://djunjong-lang.github.io/models/roborock-fca2d4d0/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/models/roborock-0f3ece0c/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/models/roborock-d99f934a/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://djunjong-lang.github.io/models/roborock-d5b335ff/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/models/xiaomi-a6494161/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/models/dreame-8f3ed9cd/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://djunjong-lang.github.io/models/dreame-b5f1a75e/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/models/roborock-842fa6ee/</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/models/dreame-80551df7/</loc><lastmod>2026-11-13</lastmod></url>
+  <url><loc>https://djunjong-lang.github.io/models/ecovacs-32057906/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/models/ecovacs-f6811d38/</loc><lastmod>2026-11-13</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/models/everybot-d7dce5f3/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/models/mova-aee87988/</loc><lastmod>2026-11-20</lastmod></url>
@@ -79,6 +82,7 @@
   <url><loc>https://djunjong-lang.github.io/models/dreame-41b51a11/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/models/dreame-0e294abd/</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/models/dreame-f7ea4d01/</loc><lastmod>2026-11-26</lastmod></url>
+  <url><loc>https://djunjong-lang.github.io/models/dreame-be883ec4/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/models/dreame-fef39013/</loc><lastmod>2026-11-13</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/models/dreame-2a71e4f4/</loc><lastmod>2026-11-24</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/models/dreame-a14177aa/</loc><lastmod>2026-11-30</lastmod></url>
@@ -145,6 +149,7 @@
   <url><loc>https://djunjong-lang.github.io/models/mova-db84f9b1/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/models/mova-da881109/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/models/mova-fb3e619b/</loc><lastmod>2026-11-24</lastmod></url>
+  <url><loc>https://djunjong-lang.github.io/models/narwal-d917ba12/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/models/narwal-fce8693e/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/models/narwal-abe1a570/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/models/narwal-2241d041/</loc><lastmod>2026-11-25</lastmod></url>
@@ -225,6 +230,17 @@
   <url><loc>https://djunjong-lang.github.io/models/xiaomi-51f1a439/</loc><lastmod>2026-11-16</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/models/xiaomi-2b6ae316/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/models/xiaomi-dead5b23/</loc><lastmod>2026-11-15</lastmod></url>
+  <url><loc>https://djunjong-lang.github.io/guides/nb-0741-dreame-cleaner-2p/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://djunjong-lang.github.io/guides/nb-0740-narwal-s30-s20-s10-cleaner/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://djunjong-lang.github.io/guides/nb-0739-roborock-compat-cleaner/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://djunjong-lang.github.io/guides/nb-0738-dreame-l20-cleaner/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://djunjong-lang.github.io/guides/nb-0737-ecovacs-compat-cleaner-2p/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://djunjong-lang.github.io/guides/nb-0736-ecovacs-cleaner/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://djunjong-lang.github.io/guides/nb-0735-dreame-cleaner/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://djunjong-lang.github.io/guides/nb-0734-roborock-compat-cleaner-2p/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://djunjong-lang.github.io/guides/nb-0733-roborock-cleaner/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://djunjong-lang.github.io/guides/nb-0701-dreame-x40-ultra/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://djunjong-lang.github.io/guides/nb-0732-narwal-freo-x-det/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/guides/nb-0731-s10/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/guides/nb-0730-narwal-freo/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/guides/nb-0729-mova-s70-ultra-roller-nodet/</loc><lastmod>2026-12-23</lastmod></url>
