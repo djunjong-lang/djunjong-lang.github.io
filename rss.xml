@@ -6,7 +6,14 @@
     <atom:link href="https://djunjong-lang.github.io/rss.xml" rel="self" type="application/rss+xml" />
     <description>로보락 · 드리미 · 에코백스 · 나르왈 · 모바 · 샤오미 기종별 소모품 규격·교체 체크리스트 아카이브</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 24 Dec 2026 15:34:42 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 21:35:33 +0900</lastBuildDate>
+    <item>
+      <title>[12/24 18시 마감 전] 홀리데이+세일 마지막 선착순 &amp; 30% 앵콜 쿠폰 총정리 (제이상점 TOP 20)</title>
+      <link>https://djunjong-lang.github.io/guides/nb-0742-roborock-cleaner/</link>
+      <guid isPermaLink="true">https://djunjong-lang.github.io/guides/nb-0742-roborock-cleaner/</guid>
+      <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
+      <description>24 18시 마감 전 점검 규격(점검 포인트 1, 점검 포인트 2, 점검 포인트 3) 및 교체 신호 비교. 24 18시 마감 전 관리 시 &#x27;점검 포인트 1&#x27;은 어떻게 점검하나요?</description>
+    </item>
     <item>
       <title>[30% 앵콜 오픈] 드리미 정품 대용량 세정제 1L 2병 (X40·X50·X60) | 제이상점 판매 26위 · 오늘 12/24 할인 조건</title>
       <link>https://djunjong-lang.github.io/guides/nb-0741-dreame-cleaner-2p/</link>
@@ -349,13 +356,6 @@
       <guid isPermaLink="true">https://djunjong-lang.github.io/guides/nb-0668-xiaomi-m30-pro/</guid>
       <pubDate>Thu, 17 Dec 2026 09:00:00 +0900</pubDate>
       <description>샤오미 미지아 M30 PRO 점검 규격(원형 극세사 물걸레 패드, 도크 세척판 · 정수·오수통, 직사각 필터 · / 크라프트 더스트백) 및 교체 신호 비교.</description>
-    </item>
-    <item>
-      <title>샤오미 로봇청소기 M40 기본 1년 세트·추가상품 안내｜연말 대청소 대비 로봇청소기 브러시·사이드브러시·백 총정리</title>
-      <link>https://djunjong-lang.github.io/guides/nb-0667-xiaomi-m40/</link>
-      <guid isPermaLink="true">https://djunjong-lang.github.io/guides/nb-0667-xiaomi-m40/</guid>
-      <pubDate>Thu, 17 Dec 2026 09:00:00 +0900</pubDate>
-      <description>샤오미 로봇청소기 M40 기본 점검 규격(오렌지 V자 메인브러시 · / 3암 사이드브러시, 브라운 크라프트 칼라 / 더스트백, 원형 극세사 패드 · / 화이트 프레임 헤파필터) 및 교체 신호 비교.</description>
     </item>
   </channel>
 </rss>
