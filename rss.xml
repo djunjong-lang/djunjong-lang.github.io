@@ -6,7 +6,14 @@
     <atom:link href="https://djunjong-lang.github.io/rss.xml" rel="self" type="application/rss+xml" />
     <description>로보락 · 드리미 · 에코백스 · 나르왈 · 모바 · 샤오미 기종별 소모품 규격·교체 체크리스트 아카이브</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 25 Dec 2026 09:35:14 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 15:33:57 +0900</lastBuildDate>
+    <item>
+      <title>로보락 Qrevo Curv 2 Flow 롤러걸레 얼룩 생길 때 배수구 점검법</title>
+      <link>https://djunjong-lang.github.io/guides/nb-0702-qrevo-curv2-flow/</link>
+      <guid isPermaLink="true">https://djunjong-lang.github.io/guides/nb-0702-qrevo-curv2-flow/</guid>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 +0900</pubDate>
+      <description>로보락 Qrevo Curv 2 점검 규격(본체 스퀴지 고무 날(날 틈새 머리카락·유막 끼임), 도크 워싱 보드 거름망(배수 홀 보풀 막힘·물 고임), 원통 롤러 기모 상태(4~6주 압축·발수화)) 및 교체 신호 비교.</description>
+    </item>
     <item>
       <title>로보락 정품 세정제 S10·S9·S8 호환｜1L 1병·2병 비교 및 물탱크 관리</title>
       <link>https://djunjong-lang.github.io/guides/nb-0742-roborock-cleaner/</link>
@@ -349,13 +356,6 @@
       <guid isPermaLink="true">https://djunjong-lang.github.io/guides/nb-0669-s8max-det/</guid>
       <pubDate>Thu, 17 Dec 2026 09:00:00 +0900</pubDate>
       <description>로보락 S8 MaxV Ultra 세제 점검 규격(점검 포인트 1, 점검 포인트 2, 본옵션(1년·6개월·3개월) vs 단품 추가상품 3열 선택표) 및 교체 신호 비교.</description>
-    </item>
-    <item>
-      <title>샤오미 미지아 M30 PRO 기본 1년 세트·추가상품 가이드｜겨울철 잦은 물걸레질·도크 물때 관리용 세정제·패드 기준</title>
-      <link>https://djunjong-lang.github.io/guides/nb-0668-xiaomi-m30-pro/</link>
-      <guid isPermaLink="true">https://djunjong-lang.github.io/guides/nb-0668-xiaomi-m30-pro/</guid>
-      <pubDate>Thu, 17 Dec 2026 09:00:00 +0900</pubDate>
-      <description>샤오미 미지아 M30 PRO 점검 규격(원형 극세사 물걸레 패드, 도크 세척판 · 정수·오수통, 직사각 필터 · / 크라프트 더스트백) 및 교체 신호 비교.</description>
     </item>
   </channel>
 </rss>
