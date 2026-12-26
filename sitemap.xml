@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://djunjong-lang.github.io/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://djunjong-lang.github.io/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/brands/roborock/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/brands/dreame/</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://djunjong-lang.github.io/brands/ecovacs/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://djunjong-lang.github.io/brands/ecovacs/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/brands/narwal/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/brands/mova/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/brands/xiaomi/</loc><lastmod>2026-12-17</lastmod></url>
@@ -106,6 +106,7 @@
   <url><loc>https://djunjong-lang.github.io/models/ecovacs-f2da351b/</loc><lastmod>2026-11-22</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/models/ecovacs-cf9d570a/</loc><lastmod>2026-11-19</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/models/ecovacs-c3400ab9/</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://djunjong-lang.github.io/models/ecovacs-487eec9e/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/models/ecovacs-01f9078e/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/models/ecovacs-5d6a2deb/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/models/ecovacs-51075106/</loc><lastmod>2026-11-15</lastmod></url>
@@ -234,6 +235,7 @@
   <url><loc>https://djunjong-lang.github.io/models/xiaomi-51f1a439/</loc><lastmod>2026-11-16</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/models/xiaomi-2b6ae316/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/models/xiaomi-dead5b23/</loc><lastmod>2026-11-15</lastmod></url>
+  <url><loc>https://djunjong-lang.github.io/guides/nb-0703-xiaomi-x20-max/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/guides/nb-0702-qrevo-curv2-flow/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/guides/nb-0742-roborock-cleaner/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/guides/nb-0741-dreame-cleaner-2p/</loc><lastmod>2026-12-24</lastmod></url>
