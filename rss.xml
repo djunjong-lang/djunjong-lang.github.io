@@ -6,7 +6,14 @@
     <atom:link href="https://djunjong-lang.github.io/rss.xml" rel="self" type="application/rss+xml" />
     <description>로보락 · 드리미 · 에코백스 · 나르왈 · 모바 · 샤오미 기종별 소모품 규격·교체 체크리스트 아카이브</description>
     <language>ko</language>
-    <lastBuildDate>Sun, 27 Dec 2026 09:35:05 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 15:34:22 +0900</lastBuildDate>
+    <item>
+      <title>로보락 S8 MaxV Ultra 앱 유지관리 잔량과 실제 부품 마모가 다른 이유</title>
+      <link>https://djunjong-lang.github.io/guides/nb-0704-s8max/</link>
+      <guid isPermaLink="true">https://djunjong-lang.github.io/guides/nb-0704-s8max/</guid>
+      <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
+      <description>로보락 S8 MaxV Ultra 점검 규격(듀오롤러 고무 날(날 끝 둥글게 마모·미세 찢김), 더스트백 부직포(겉이 팽팽해지기 전 눌러 딱딱함), 배기 헤파 필터(주름 골 회색 막힘·모터 소음)) 및 교체 신호 비교.</description>
+    </item>
     <item>
       <title>샤오미 X20 MAX 온수 세척인데 물비린내가 남을 때 점검할 곳 4곳</title>
       <link>https://djunjong-lang.github.io/guides/nb-0703-xiaomi-x20-max/</link>
@@ -349,13 +356,6 @@
       <guid isPermaLink="true">https://djunjong-lang.github.io/guides/nb-0671-roborock-s8max-dispenser/</guid>
       <pubDate>Thu, 17 Dec 2026 09:00:00 +0900</pubDate>
       <description>로보락 S8 MaxV Ultra 점검 규격(자동 세제 디스펜서 / 모듈·카트리지, 적·흑 듀오롤러 · / 3발 사이드브러시, 반원형·미니 걸레 · / 필터·더스트백) 및 교체 신호 비교.</description>
-    </item>
-    <item>
-      <title>로보락 S8 MaxV Ultra 기본 1년 세트(세제 미포함)｜한겨울 실내 난방·환기 부족 시 걸레 쉰내·필터 저하 예방법</title>
-      <link>https://djunjong-lang.github.io/guides/nb-0670-s8max/</link>
-      <guid isPermaLink="true">https://djunjong-lang.github.io/guides/nb-0670-s8max/</guid>
-      <pubDate>Thu, 17 Dec 2026 09:00:00 +0900</pubDate>
-      <description>로보락 S8 MaxV Ultra 점검 규격(물걸레 청소 후 / 바닥 쉰내·물자국(반원형 메인 걸레 · / 원형 미니 걸레 패드), 흡입 소음 증가· / 미세먼지 잔류(코너탭 헤파필터 · / 회색 칼라 더스트백), 겨울 보풀·머리카락 / 뭉침 및 틱틱거림(적·흑 듀오롤러</description>
     </item>
   </channel>
 </rss>
