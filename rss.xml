@@ -6,7 +6,14 @@
     <atom:link href="https://djunjong-lang.github.io/rss.xml" rel="self" type="application/rss+xml" />
     <description>로보락 · 드리미 · 에코백스 · 나르왈 · 모바 · 샤오미 기종별 소모품 규격·교체 체크리스트 아카이브</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 28 Dec 2026 09:36:37 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 15:36:32 +0900</lastBuildDate>
+    <item>
+      <title>모바 S70 Ultra Roller 롤러 뭉침 풀고 바닥 마찰력 되살리는 관리법</title>
+      <link>https://djunjong-lang.github.io/guides/nb-0705-mova-s70-ultra-roller/</link>
+      <guid isPermaLink="true">https://djunjong-lang.github.io/guides/nb-0705-mova-s70-ultra-roller/</guid>
+      <pubDate>Mon, 28 Dec 2026 09:00:00 +0900</pubDate>
+      <description>모바 S70 Ultra Roller 롤러 점검 규격(롤러 중앙 극세사(주방 기름기·세제 거품 잔류), 양끝 플라스틱 캡 홈(끈적한 머리카락·기모 끼임), 기모 탄성·변색선(눌림·회색 띠 고착)) 및 교체 신호 비교.</description>
+    </item>
     <item>
       <title>로보락 S8 MaxV Ultra 앱 유지관리 잔량과 실제 부품 마모가 다른 이유</title>
       <link>https://djunjong-lang.github.io/guides/nb-0704-s8max/</link>
@@ -349,13 +356,6 @@
       <guid isPermaLink="true">https://djunjong-lang.github.io/guides/nb-0673-dreame-l20-ultra/</guid>
       <pubDate>Thu, 17 Dec 2026 09:00:00 +0900</pubDate>
       <description>드리미 L20 울트라 점검 규격(세로형 블랙 프레임 필터 / (먼지통 헤파필터), 크라프트 칼라 더스트백 / (도크 먼지봉투), 스파이럴 브러시 · 원형 걸레 · 세정액) 및 교체 신호 비교.</description>
-    </item>
-    <item>
-      <title>로보락 S8 MaxV Ultra 자동 세제 디스펜서 키트｜연말 대청소 대비 브러시·사이드브러시·더스트백 총정리</title>
-      <link>https://djunjong-lang.github.io/guides/nb-0671-roborock-s8max-dispenser/</link>
-      <guid isPermaLink="true">https://djunjong-lang.github.io/guides/nb-0671-roborock-s8max-dispenser/</guid>
-      <pubDate>Thu, 17 Dec 2026 09:00:00 +0900</pubDate>
-      <description>로보락 S8 MaxV Ultra 점검 규격(자동 세제 디스펜서 / 모듈·카트리지, 적·흑 듀오롤러 · / 3발 사이드브러시, 반원형·미니 걸레 · / 필터·더스트백) 및 교체 신호 비교.</description>
     </item>
   </channel>
 </rss>
