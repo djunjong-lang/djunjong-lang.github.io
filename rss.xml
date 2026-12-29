@@ -6,7 +6,14 @@
     <atom:link href="https://djunjong-lang.github.io/rss.xml" rel="self" type="application/rss+xml" />
     <description>로보락 · 드리미 · 에코백스 · 나르왈 · 모바 · 샤오미 기종별 소모품 규격·교체 체크리스트 아카이브</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 29 Dec 2026 09:38:00 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 15:37:43 +0900</lastBuildDate>
+    <item>
+      <title>로봇청소기 전용 세제 vs 주방세제 차이｜물통 거품 오류·배관 막힘 3가지 이유</title>
+      <link>https://djunjong-lang.github.io/guides/nb-0706-roborock-cleaner/</link>
+      <guid isPermaLink="true">https://djunjong-lang.github.io/guides/nb-0706-roborock-cleaner/</guid>
+      <pubDate>Tue, 29 Dec 2026 09:00:00 +0900</pubDate>
+      <description>로봇청소기 점검 규격(1~2mm 급수 펌프 호스(미세 기포 에어락·공회전), 청수통 자석 플로트(점성 코팅·수위 오감지), 실리콘 밸브·노즐(강알칼리·결정 석출 경화)) 및 교체 신호 비교. 로봇청소기의 1~2mm 급수 펌프 호스 규격과 관리 기준은 무엇인가요?</description>
+    </item>
     <item>
       <title>모바 S70 Ultra Roller 롤러 뭉침 풀고 바닥 마찰력 되살리는 관리법</title>
       <link>https://djunjong-lang.github.io/guides/nb-0705-mova-s70-ultra-roller/</link>
@@ -349,13 +356,6 @@
       <guid isPermaLink="true">https://djunjong-lang.github.io/guides/nb-0674-dreame-l20-cleaner/</guid>
       <pubDate>Fri, 18 Dec 2026 09:00:00 +0900</pubDate>
       <description>드리미 L20 Ultra 세제 점검 규격(걸레 쉰내 · 바닥 물자국, 흡입력 저하 · 모터 소음 증가, 스테이션 오수통·세척판 악취) 및 교체 신호 비교. 겨울 난방 마루에 맹물로만 물걸레질을 돌리면 왜 바닥이 끈적이거나 자국이 남나요?</description>
-    </item>
-    <item>
-      <title>드리미 L20 울트라·X30 울트라 세제 포함 1년 세트｜기종별 1년 세트 본옵션·추가상품 단품 헷갈리지 않는 선택표</title>
-      <link>https://djunjong-lang.github.io/guides/nb-0673-dreame-l20-ultra/</link>
-      <guid isPermaLink="true">https://djunjong-lang.github.io/guides/nb-0673-dreame-l20-ultra/</guid>
-      <pubDate>Thu, 17 Dec 2026 09:00:00 +0900</pubDate>
-      <description>드리미 L20 울트라 점검 규격(세로형 블랙 프레임 필터 / (먼지통 헤파필터), 크라프트 칼라 더스트백 / (도크 먼지봉투), 스파이럴 브러시 · 원형 걸레 · 세정액) 및 교체 신호 비교.</description>
     </item>
   </channel>
 </rss>

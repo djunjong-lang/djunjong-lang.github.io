@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://djunjong-lang.github.io/</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://djunjong-lang.github.io/brands/roborock/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://djunjong-lang.github.io/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://djunjong-lang.github.io/brands/roborock/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/brands/dreame/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/brands/ecovacs/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/brands/narwal/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/brands/mova/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/brands/xiaomi/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/brands/everybot/</loc><lastmod>2026-12-18</lastmod></url>
-  <url><loc>https://djunjong-lang.github.io/brands/cleaner/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://djunjong-lang.github.io/brands/cleaner/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/models/roborock-07021193/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/models/narwal-55365a07/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/models/roborock-a76bbb5d/</loc><lastmod>2026-12-23</lastmod></url>
@@ -212,6 +212,7 @@
   <url><loc>https://djunjong-lang.github.io/models/roborock-38961e71/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/models/roborock-df51ae1a/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/models/roborock-d63132df/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://djunjong-lang.github.io/models/roborock-beffedd8/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/models/roborock-7fe530b8/</loc><lastmod>2026-11-22</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/models/roborock-afb2c166/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/models/roborock-2d2aeb9f/</loc><lastmod>2026-11-17</lastmod></url>
@@ -236,6 +237,7 @@
   <url><loc>https://djunjong-lang.github.io/models/xiaomi-51f1a439/</loc><lastmod>2026-11-16</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/models/xiaomi-2b6ae316/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/models/xiaomi-dead5b23/</loc><lastmod>2026-11-15</lastmod></url>
+  <url><loc>https://djunjong-lang.github.io/guides/nb-0706-roborock-cleaner/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/guides/nb-0705-mova-s70-ultra-roller/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/guides/nb-0704-s8max/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://djunjong-lang.github.io/guides/nb-0703-xiaomi-x20-max/</loc><lastmod>2026-12-26</lastmod></url>
