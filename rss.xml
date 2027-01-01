@@ -6,7 +6,14 @@
     <atom:link href="https://djunjong-lang.github.io/rss.xml" rel="self" type="application/rss+xml" />
     <description>로보락 · 드리미 · 에코백스 · 나르왈 · 모바 · 샤오미 기종별 소모품 규격·교체 체크리스트 아카이브</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 01 Jan 2027 09:36:57 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 15:34:43 +0900</lastBuildDate>
+    <item>
+      <title>드리미 L20 Ultra 카트리지형 세제 노즐 막힘 확인과 청수통 관리</title>
+      <link>https://djunjong-lang.github.io/guides/nb-0709-dreame-l20-ultra/</link>
+      <guid isPermaLink="true">https://djunjong-lang.github.io/guides/nb-0709-dreame-l20-ultra/</guid>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 +0900</pubDate>
+      <description>드리미 L20 Ultra 카트리지형 세제 점검 규격(하단 십자 실리콘 밸브(건조된 세제 젤리화 막), 상단 뚜껑 에어 벤트(통 내부 진공·압력 잠김), 청수통 튜브 끝 필터(수통 내벽 슬라임 막힘)) 및 교체 신호 비교.</description>
+    </item>
     <item>
       <title>로보락 Qrevo 2 Pro 원형 물걸레 회전 불균형과 벨크로 접착력 체크</title>
       <link>https://djunjong-lang.github.io/guides/nb-0708-qrevo-2-pro/</link>
@@ -349,13 +356,6 @@
       <guid isPermaLink="true">https://djunjong-lang.github.io/guides/nb-0677-ecovacs-cleaner-2p/</guid>
       <pubDate>Fri, 18 Dec 2026 09:00:00 +0900</pubDate>
       <description>에코백스 디봇 정품 세정제 1L 2병 세트·추가상품 점검 규격(세정제만 소진 · / 소모품 충분, 세정제 + 특정 / 1~2품목 부족, 전 품목 교체 / 시기 도래) 및 교체 신호 비교.</description>
-    </item>
-    <item>
-      <title>에코백스 디봇 T50 프로 옴니 세제 포함 1년 패키지｜겨울철 잦은 물걸레질·도크 물때 관리용 세정제·패드 기준</title>
-      <link>https://djunjong-lang.github.io/guides/nb-0676-ecovacs-t50-pro-omni/</link>
-      <guid isPermaLink="true">https://djunjong-lang.github.io/guides/nb-0676-ecovacs-t50-pro-omni/</guid>
-      <pubDate>Fri, 18 Dec 2026 09:00:00 +0900</pubDate>
-      <description>에코백스 디봇 T50 프로 점검 규격(원형 회전 걸레 · 전용 세정제, V자 메인 · 3암 사이드브러시(솔·고무 V자 브러시 + 블루 링 3암 사이드브러시), 워셔블 필터 · 더스트백(블랙 프레임 주름 필터 + 화이트 칼라 더스트백)) 및 교체 신호 비교.</description>
     </item>
   </channel>
 </rss>
