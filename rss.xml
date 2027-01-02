@@ -6,7 +6,14 @@
     <atom:link href="https://djunjong-lang.github.io/rss.xml" rel="self" type="application/rss+xml" />
     <description>로보락 · 드리미 · 에코백스 · 나르왈 · 모바 · 샤오미 기종별 소모품 규격·교체 체크리스트 아카이브</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 02 Jan 2027 09:36:12 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 15:35:58 +0900</lastBuildDate>
+    <item>
+      <title>로보락 S10 MaxV Ultra 겨울철 보일러 난방 마루 물자국 줄이는 수량 설정</title>
+      <link>https://djunjong-lang.github.io/guides/nb-0710-s10/</link>
+      <guid isPermaLink="true">https://djunjong-lang.github.io/guides/nb-0710-s10/</guid>
+      <pubDate>Sat, 02 Jan 2027 09:00:00 +0900</pubDate>
+      <description>로보락 S10 MaxV Ultra 점검 규격(거실·안방 출수 단계(급속 증발·미네랄 테두리), 도크 복귀 세척 간격(먼지 끌림·오염 재전달), 예약 가동 시간대(바닥 최고 온도 구간 충돌)) 및 교체 신호 비교.</description>
+    </item>
     <item>
       <title>드리미 L20 Ultra 카트리지형 세제 노즐 막힘 확인과 청수통 관리</title>
       <link>https://djunjong-lang.github.io/guides/nb-0709-dreame-l20-ultra/</link>
@@ -349,13 +356,6 @@
       <guid isPermaLink="true">https://djunjong-lang.github.io/guides/nb-0678-ecovacs-compat-cleaner-2p/</guid>
       <pubDate>Fri, 18 Dec 2026 09:00:00 +0900</pubDate>
       <description>에코백스 디봇 호환 세정제 1L 2병 세트·추가상품 점검 규격(걸레질 직후 바닥 / 비린내 · 쉰내(롤러·회전 물걸레 패드 / + 도크 세척 트레이), 흡입력 저하 · / 배기구 꿉꿉한 냄새(먼지통 차콜 필터 / + 밀봉 더스트백), 도크 세척 후에도 / 바닥 발자국</description>
-    </item>
-    <item>
-      <title>에코백스 디봇 정품 세정제 1L 2병 세트·추가상품｜기종별 1년 세트 본옵션·추가상품 단품 헷갈리지 않는 선택표</title>
-      <link>https://djunjong-lang.github.io/guides/nb-0677-ecovacs-cleaner-2p/</link>
-      <guid isPermaLink="true">https://djunjong-lang.github.io/guides/nb-0677-ecovacs-cleaner-2p/</guid>
-      <pubDate>Fri, 18 Dec 2026 09:00:00 +0900</pubDate>
-      <description>에코백스 디봇 정품 세정제 1L 2병 세트·추가상품 점검 규격(세정제만 소진 · / 소모품 충분, 세정제 + 특정 / 1~2품목 부족, 전 품목 교체 / 시기 도래) 및 교체 신호 비교.</description>
     </item>
   </channel>
 </rss>
